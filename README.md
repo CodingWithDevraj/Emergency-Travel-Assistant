@@ -1,18 +1,8 @@
-````markdown
-<div align="center">
 
-# 🌍 Emergency Travel Assistant
+
+# Emergency Travel Assistant
 
 ### Intelligent Travel Planning Platform Powered by Spring Boot & Real-Time APIs
-
-![Java](https://img.shields.io/badge/Java-21-red)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-brightgreen)
-![React](https://img.shields.io/badge/React-18-61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-8-blue)
-![JWT](https://img.shields.io/badge/Security-JWT-success)
-![Docker](https://img.shields.io/badge/Docker-Ready-2496ED)
-![REST API](https://img.shields.io/badge/API-REST-orange)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ### **One Platform. Multiple Travel Services. Smarter Decisions.**
 
@@ -22,7 +12,7 @@
 
 ---
 
-# 📖 Overview
+#  Overview
 
 Planning a trip often requires switching between multiple applications:
 
@@ -38,19 +28,19 @@ This fragmented workflow wastes time and increases the chances of missing critic
 
 Users simply enter their destination, and the application automatically retrieves:
 
-- 🗺 Best travel route
-- 🌤 Current weather conditions
-- 🌧 Weather forecast
-- 💱 Live currency exchange rates
-- 🚑 Nearby emergency services
-- 📍 Destination insights
-- 💰 Estimated travel budget
+-  Best travel route
+-  Current weather conditions
+-  Weather forecast
+-  Live currency exchange rates
+-  Nearby emergency services
+-  Destination insights
+-  Estimated travel budget
 
 Instead of opening multiple apps, travelers receive everything they need from one dashboard.
 
 ---
 
-# 🎯 Problem Statement
+#  Problem Statement
 
 Modern travelers depend on several applications to plan a journey.
 
@@ -68,9 +58,9 @@ Emergency Travel Assistant centralizes this information into one seamless platfo
 
 ---
 
-# ✨ Key Features
+#  Key Features
 
-## 🌍 Destination Search
+##  Destination Search
 
 - Search any destination worldwide
 - City autocomplete
@@ -80,7 +70,7 @@ Emergency Travel Assistant centralizes this information into one seamless platfo
 
 ---
 
-## 🗺 Route Planning
+##  Route Planning
 
 - Source & destination
 - Distance calculation
@@ -90,7 +80,7 @@ Emergency Travel Assistant centralizes this information into one seamless platfo
 
 ---
 
-## 🌤 Weather Intelligence
+##  Weather Intelligence
 
 - Current weather
 - Hourly forecast
@@ -104,7 +94,7 @@ Emergency Travel Assistant centralizes this information into one seamless platfo
 
 ---
 
-## 💱 Currency Converter
+##  Currency Converter
 
 - Live exchange rates
 - Multiple currencies
@@ -114,7 +104,7 @@ Emergency Travel Assistant centralizes this information into one seamless platfo
 
 ---
 
-## 🚑 Emergency Services
+##  Emergency Services
 
 Locate nearby:
 
@@ -127,7 +117,7 @@ Locate nearby:
 
 ---
 
-## 📊 Smart Travel Dashboard
+##  Smart Travel Dashboard
 
 A single dashboard displaying:
 
@@ -141,7 +131,7 @@ A single dashboard displaying:
 
 ---
 
-## ❤️ Favorite Trips
+##  Favorite Trips
 
 - Save destinations
 - Travel history
@@ -150,7 +140,7 @@ A single dashboard displaying:
 
 ---
 
-## 🔔 Smart Notifications
+##  Smart Notifications
 
 Receive alerts for:
 
@@ -161,7 +151,7 @@ Receive alerts for:
 
 ---
 
-# 🏗 System Architecture
+#  System Architecture
 
 ```
                     React Frontend
@@ -185,7 +175,7 @@ Receive alerts for:
 
 ---
 
-# 🚀 Tech Stack
+#  Tech Stack
 
 ## Backend
 
@@ -235,7 +225,7 @@ Receive alerts for:
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```
 Emergency-Travel-Assistant/
@@ -266,7 +256,7 @@ Emergency-Travel-Assistant/
 
 ---
 
-# 🔄 Application Workflow
+#  Application Workflow
 
 ```
 User enters destination
@@ -308,7 +298,7 @@ Return Unified JSON Response
 
 ---
 
-# 🔐 Authentication
+#  Authentication
 
 - JWT Authentication
 - Refresh Token
@@ -319,7 +309,7 @@ Return Unified JSON Response
 
 ---
 
-# 📡 REST API Endpoints
+#  REST API Endpoints
 
 ## Authentication
 
@@ -371,7 +361,7 @@ DELETE /api/v1/favorites/{id}
 
 ---
 
-# 📊 Database Design
+#  Database Design
 
 ```
 Users
@@ -389,7 +379,7 @@ WeatherCache
 
 ---
 
-# ⚡ Performance Optimizations
+#  Performance Optimizations
 
 - Response caching using Redis
 - Parallel API calls with CompletableFuture
@@ -401,7 +391,7 @@ WeatherCache
 
 ---
 
-# 🛡 Security Features
+#  Security Features
 
 - JWT Authentication
 - Refresh Tokens
@@ -414,7 +404,7 @@ WeatherCache
 
 ---
 
-# 🌟 Future Enhancements
+#  Future Enhancements
 
 - AI Travel Recommendations
 - Hotel Booking Integration
@@ -429,56 +419,5 @@ WeatherCache
 
 ---
 
-# 📚 What You'll Learn
 
-- Enterprise Spring Boot Development
-- REST API Design
-- Third-Party API Integration
-- JWT Authentication
-- Layered Architecture
-- Exception Handling
-- DTO Mapping
-- API Aggregation Pattern
-- Docker Deployment
-- Secure Backend Development
-- Clean Code Practices
-- Production-Level Project Structure
 
----
-
-# 💡 Why This Project?
-
-Unlike traditional travel applications that focus on a single service, **Emergency Travel Assistant** acts as an **API Aggregation Platform**, combining navigation, weather intelligence, and currency conversion into a unified travel experience.
-
-The project demonstrates real-world backend engineering concepts such as:
-
-- External REST API orchestration
-- Service aggregation
-- Secure authentication
-- Layered architecture
-- Scalable Spring Boot design
-- Production-ready coding practices
-
-It is specifically designed to showcase the skills expected from Java Backend Engineers in product-based companies and serves as an excellent portfolio project for fresh graduates and software engineering interviews.
-
----
-
-<div align="center">
-
-### ⭐ If you found this project useful, consider giving it a star!
-
-**Built with ❤️ using Java, Spring Boot, React & Real-Time REST APIs**
-
-</div>
-````
-
-**One suggestion:** To make this project truly **FAANG-level and unique**, don't stop at just three APIs. Add:
-
-* Google Maps API (routing)
-* OpenWeather API (weather)
-* ExchangeRate API (currency)
-* Google Places API (nearby hospitals, ATMs, fuel stations)
-* Travel Advisory API (government travel advisories)
-* Time Zone API
-
-Using **5–6 external APIs** with asynchronous calls (`CompletableFuture` or `WebClient`) and response aggregation will make the project significantly stronger and more impressive than a standard CRUD application.
